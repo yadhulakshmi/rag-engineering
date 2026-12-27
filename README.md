@@ -1,6 +1,10 @@
 # RAG Engineering
 
-This collection is a technical learning guide. The runnable implementations, dependencies and setup scripts live in [Recall Intelligence AI](https://github.com/yadhulakshmi/recall-intelligence-ai). Source links point to the [audited revision](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/README.md).
+This collection pairs a technical guide with a runnable project. Each numbered folder contains an independent project and its techniques.
+
+## Project index
+
+[**01 — Recall Intelligence AI**](01-recall-intelligence-ai/README.md) explores US automotive recall records through retrieval, evidence review and optional generation. The project was imported from the [standalone Recall repository](https://github.com/yadhulakshmi/recall-intelligence-ai) at [revision `7aa674eb72eb6b12faf3e5a47836cb71a8f008dc`](https://github.com/yadhulakshmi/recall-intelligence-ai/commit/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc).
 
 [Pipeline](#how-rag-works) · [Architecture comparison](#architecture-comparison) · [Benchmark](#historical-benchmark) · [Setup](#getting-started) · [Learning path](#learning-path)
 
@@ -69,16 +73,16 @@ The examples are illustrative industry uses. Each guide includes an original wor
 
 | Guide | Canonical implementation | Use case | Advantage and tradeoff |
 | --- | --- | --- | --- |
-| [Naive RAG](01-naive-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/01-naive-rag/run.py) | Semantic baseline | Simple search, weak relevance guarantees |
-| [Hybrid RAG](02-hybrid-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/02-hybrid-rag/run.py) | Part terms and paraphrases | Broader coverage, two search paths |
-| [Reranking RAG](03-reranking-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/03-reranking-rag/run.py) | Shortlist ordering | Fine-grained scoring, higher CPU time |
-| [Multi-query RAG](04-multi-query-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/04-multi-query-rag/run.py) | Vocabulary gaps | More formulations, more searches |
-| [Multilingual RAG](05-multilingual-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/05-multilingual-rag/run.py) | Cross-language search | English evidence, uneven coverage |
-| [Graph-enhanced RAG](06-graph-enhanced-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/06-graph-enhanced-rag/run.py) | Linked records | Visible paths, incidental links |
-| [Conversational RAG](07-conversational-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/07-conversational-rag/run.py) | Follow-up questions | Less repetition, stale context risk |
-| [Corrective RAG](08-corrective-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/08-corrective-rag/run.py) | Evidence rejection | Explicit checks, frequent false rejection |
-| [RAG Evaluation](09-rag-evaluation/README.md) | [Benchmark](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/09-rag-evaluation/benchmark.py) · [Renderer](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/09-rag-evaluation/render.py) | Regression analysis | Comparable metrics, limited labels |
-| [Metadata-filtered retrieval](metadata-filtered-rag/README.md) | [CLI](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/metadata-filtered-rag/run.py) | Known vehicle or campaign | Precise scope, brittle constraints |
+| [Naive RAG](01-recall-intelligence-ai/01-naive-rag/README.md) | [CLI](01-recall-intelligence-ai/01-naive-rag/run.py) | Semantic baseline | Simple search, weak relevance guarantees |
+| [Hybrid RAG](01-recall-intelligence-ai/02-hybrid-rag/README.md) | [CLI](01-recall-intelligence-ai/02-hybrid-rag/run.py) | Part terms and paraphrases | Broader coverage, two search paths |
+| [Reranking RAG](01-recall-intelligence-ai/03-reranking-rag/README.md) | [CLI](01-recall-intelligence-ai/03-reranking-rag/run.py) | Shortlist ordering | Fine-grained scoring, higher CPU time |
+| [Multi-query RAG](01-recall-intelligence-ai/04-multi-query-rag/README.md) | [CLI](01-recall-intelligence-ai/04-multi-query-rag/run.py) | Vocabulary gaps | More formulations, more searches |
+| [Multilingual RAG](01-recall-intelligence-ai/05-multilingual-rag/README.md) | [CLI](01-recall-intelligence-ai/05-multilingual-rag/run.py) | Cross-language search | English evidence, uneven coverage |
+| [Graph-enhanced RAG](01-recall-intelligence-ai/06-graph-enhanced-rag/README.md) | [CLI](01-recall-intelligence-ai/06-graph-enhanced-rag/run.py) | Linked records | Visible paths, incidental links |
+| [Conversational RAG](01-recall-intelligence-ai/07-conversational-rag/README.md) | [CLI](01-recall-intelligence-ai/07-conversational-rag/run.py) | Follow-up questions | Less repetition, stale context risk |
+| [Corrective RAG](01-recall-intelligence-ai/08-corrective-rag/README.md) | [CLI](01-recall-intelligence-ai/08-corrective-rag/run.py) | Evidence rejection | Explicit checks, frequent false rejection |
+| [RAG Evaluation](01-recall-intelligence-ai/09-rag-evaluation/README.md) | [Benchmark](01-recall-intelligence-ai/09-rag-evaluation/benchmark.py) · [Renderer](01-recall-intelligence-ai/09-rag-evaluation/render.py) | Regression analysis | Comparable metrics, limited labels |
+| [Metadata-filtered retrieval](01-recall-intelligence-ai/metadata-filtered-rag/README.md) | [CLI](01-recall-intelligence-ai/metadata-filtered-rag/run.py) | Known vehicle or campaign | Precise scope, brittle constraints |
 
 ### Choosing an approach
 
@@ -106,9 +110,9 @@ flowchart TD
 
 The flagship Streamlit application lets analysts search US automotive recall evidence, compare up to four methods and trace passages to NHTSA records. It is a research prototype. Use the official NHTSA lookup for VIN eligibility and seek professional automotive safety advice.
 
-**Retrieval-only screenshots** · [Overview](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/overview.png) · [Recall Assistant](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/assistant.png) · [Architecture Lab](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/lab.png) · [Knowledge Graph](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/graph.png) · [Evaluation Dashboard](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/evaluation.png) · [Dataset Explorer](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/assets/dataset.png)
+**Retrieval-only screenshots** · [Overview](01-recall-intelligence-ai/documentation/assets/overview.png) · [Recall Assistant](01-recall-intelligence-ai/documentation/assets/assistant.png) · [Architecture Lab](01-recall-intelligence-ai/documentation/assets/lab.png) · [Knowledge Graph](01-recall-intelligence-ai/documentation/assets/graph.png) · [Evaluation Dashboard](01-recall-intelligence-ai/documentation/assets/evaluation.png) · [Dataset Explorer](01-recall-intelligence-ai/documentation/assets/dataset.png)
 
-[Application guide](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/application/README.md) · [Architecture](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/architecture.md) · [Nine workflow diagrams](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/diagrams.md) · [Dataset audit](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/dataset.md)
+[Application guide](01-recall-intelligence-ai/application/README.md) · [Architecture](01-recall-intelligence-ai/documentation/architecture.md) · [Nine workflow diagrams](01-recall-intelligence-ai/documentation/diagrams.md) · [Dataset audit](01-recall-intelligence-ai/documentation/dataset.md)
 
 ## Historical benchmark
 
@@ -136,17 +140,18 @@ Filtered hybrid and multi-query received extra metadata constraints on **five of
 - **Citation provenance** was independently verified for **991 of 991 occurrences**. The historical counter compared JSON lists with Python tuples and reported zero verified sources. The audit establishes traceability, not answer faithfulness.
 - **Live generation** remains partially verified. In the three-request campaign check, English gave the correct remedy but omitted vehicle and campaign details. Hindi overstated certainty and lost repair detail. Malayalam generation failed and returned English evidence. Earlier checks included a provider error, three abstentions and an answer that overstated certainty.
 
-[Evaluation report](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/evaluation.md) · [Saved metrics](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/benchmark-summary.json) · [Cases](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/09-rag-evaluation/cases.json) · [Earlier live checks](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/01-naive-rag/README.md)
+[Evaluation report](01-recall-intelligence-ai/documentation/evaluation.md) · [Saved metrics](01-recall-intelligence-ai/documentation/benchmark-summary.json) · [Cases](01-recall-intelligence-ai/09-rag-evaluation/cases.json) · [Earlier live checks](01-recall-intelligence-ai/01-naive-rag/README.md)
 
 ## Getting started
 
-Run these PowerShell examples from the **Recall Intelligence AI repository root**. The collection has no runtime. The reference environment used Windows x64, Python 3.12.4 and CPU PyTorch. It previously passed 62 tests with a FAISS/NumPy deprecation warning. A clean installation remains unverified.
+Start in the collection root and enter `01-recall-intelligence-ai/` before running any project commands. The reference environment used Windows x64, Python 3.12.4 and CPU PyTorch. It previously passed 62 tests with a FAISS/NumPy deprecation warning. A clean installation remains unverified.
 
 ### Fresh setup
 
-Use the [reproduction guide](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/documentation/reproduction.md) for snapshot and model requirements. Package and model acquisition require network access. The public archive can change. Exact reproduction requires the original pinned bytes and remains unverified for a fresh download. Stop on a hash mismatch.
+Use the [reproduction guide](01-recall-intelligence-ai/documentation/reproduction.md) for snapshot and model requirements. Package and model acquisition require network access. The public archive can change. Exact reproduction requires the original pinned bytes and remains unverified for a fresh download. Stop on a hash mismatch.
 
 ```powershell
+Set-Location .\01-recall-intelligence-ai
 py -3.12 -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install -r requirements-dev.txt
@@ -160,7 +165,7 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -X utf8 scripts/build_phase4.py
 ```
 
-The historical indexes precede the Phase 4 build. Skip builds on an existing installation. The Phase 4 script refuses to overwrite existing indexes. See [runtime dependencies](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/requirements.txt) and [development dependencies](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/requirements-dev.txt).
+The historical indexes precede the Phase 4 build. Skip builds on an existing installation. The Phase 4 script refuses to overwrite existing indexes. See [runtime dependencies](01-recall-intelligence-ai/requirements.txt) and [development dependencies](01-recall-intelligence-ai/requirements-dev.txt).
 
 ### Local retrieval and application
 
@@ -172,17 +177,17 @@ $q = "What is the remedy for campaign 10V271000?"
 & $py -m streamlit run application/app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true
 ```
 
-The application reads saved Phase 4 artifacts, including the benchmark JSON. For a fresh setup, follow the [evaluation guide](09-rag-evaluation/README.md) to produce those artifacts before launch. The app does not build indexes or run benchmarks.
+The application reads saved Phase 4 artifacts, including the benchmark JSON. For a fresh setup, follow the [evaluation guide](01-recall-intelligence-ai/09-rag-evaluation/README.md) to produce those artifacts before launch. The app does not build indexes or run benchmarks.
 
 ### Optional provider configuration
 
-Local retrieval needs no key. Groq supports the configured `openai/gpt-oss-20b` model. For separately authorized generation, use the [environment template](https://github.com/yadhulakshmi/recall-intelligence-ai/blob/7aa674eb72eb6b12faf3e5a47836cb71a8f008dc/.env.example) in a private, ignored `.env` in Recall. Keep `GROQ_API_KEY` private. The template also defines `LLM_PROVIDER`, `GROQ_MODEL`, `EMBEDDING_MODEL` and `RERANKER_MODEL`. The last two describe fixed local models.
+Local retrieval needs no key. Groq supports the configured `openai/gpt-oss-20b` model. For separately authorized generation, use the [environment template](01-recall-intelligence-ai/.env.example) in a private, ignored `.env` in the project folder. Keep `GROQ_API_KEY` private. The template also defines `LLM_PROVIDER`, `GROQ_MODEL`, `EMBEDDING_MODEL` and `RERANKER_MODEL`. The last two describe fixed local models.
 
 Confirm account limits and authorization before enabling generation or provider-based query expansion. The app requires an explicitly enabled launch, a generation selection and a submitted question. The standard command above remains retrieval-only.
 
 ## Repository structure
 
-This collection contains one index and ten guide folders matching Recall’s names. The [architecture comparison](#architecture-comparison) links every guide. Recall holds the executable files.
+The collection root contains this README, shared ignore rules and [01-recall-intelligence-ai/](01-recall-intelligence-ai/README.md). The [architecture comparison](#architecture-comparison) links each guide and its local implementation. Paths below are relative to the project folder.
 
 | Recall path | Purpose |
 | --- | --- |
@@ -194,6 +199,6 @@ This collection contains one index and ten guide folders matching Recall’s nam
 
 ## Learning path
 
-Start with [dense retrieval](01-naive-rag/README.md), then compare [hybrid search](02-hybrid-rag/README.md) and [metadata filtering](metadata-filtered-rag/README.md) on one campaign. Inspect the original ranks before trying [reranking](03-reranking-rag/README.md) or [query expansion](04-multi-query-rag/README.md). Use the [evaluation guide](09-rag-evaluation/README.md) to investigate misses.
+Start with [dense retrieval](01-recall-intelligence-ai/01-naive-rag/README.md), then compare [hybrid search](01-recall-intelligence-ai/02-hybrid-rag/README.md) and [metadata filtering](01-recall-intelligence-ai/metadata-filtered-rag/README.md) on one campaign. Inspect the original ranks before trying [reranking](01-recall-intelligence-ai/03-reranking-rag/README.md) or [query expansion](01-recall-intelligence-ai/04-multi-query-rag/README.md). Use the [evaluation guide](01-recall-intelligence-ai/09-rag-evaluation/README.md) to investigate misses.
 
 The sample omits campaigns. Graph-enhanced retrieval uses bounded record associations and is not full Microsoft GraphRAG. Agentic RAG and Multimodal RAG are outside the implemented scope. Future work should independently review relevance labels, broaden language coverage, investigate false rejections and assess generated claims against source passages.
